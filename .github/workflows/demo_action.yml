@@ -1,0 +1,17 @@
+name: Demo_NODE_Action
+on: [push]
+
+
+jobs:
+  My_First_Job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: "This will checkout the code to the runner"
+        uses: actions/checkout@v6
+
+      - name: "installing the latest node"
+        uses: actions/setup-no@v6
+
+      - name: "it can instal any useful dependencies"
+        run: node --version
+        
