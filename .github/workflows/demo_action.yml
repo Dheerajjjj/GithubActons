@@ -10,7 +10,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: "installing the latest node"
-        uses: actions/setup-no@v6
+        uses: actions/setup-node@v6
 
       - name: "it can instal any useful dependencies"
         run: node --version
